@@ -312,6 +312,17 @@ button{font-family:inherit}
   .cart-review{padding:6px 14px 14px}
   .co-msg{margin:0 14px 14px}
 }
+
+.blueprint-card{width:100%;max-width:860px;margin:0 auto 22px;background:linear-gradient(135deg,#1a120c,#16171b 55%);border:1px solid rgba(219,84,30,.55);border-radius:24px;padding:26px 24px;text-align:left}
+.blueprint-card .kicker{color:#db541e;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin-bottom:8px}
+.blueprint-card h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(28px,5vw,42px);line-height:1;margin-bottom:10px}
+.blueprint-card p{color:#e8e6df;max-width:640px;margin-bottom:14px}
+.blueprint-card ul{color:#c9c7c0;margin:0 0 18px 18px;line-height:1.7}
+.bp-actions{display:flex;gap:12px;flex-wrap:wrap}
+.bp-btn{display:inline-flex;padding:14px 24px;border-radius:100px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.bp-buy{background:#db541e;color:#fff}
+.bp-coach{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
+.bp-note{color:#9a9a96;font-size:13px;margin-top:12px}
 </style>
 </head>
 <body>
@@ -327,6 +338,24 @@ button{font-family:inherit}
     <h1>Shop</h1>
     <p>Secure checkout by Stripe</p>
   </div>
+
+
+  <section class="blueprint-card">
+    <div class="kicker">New &middot; Digital guide</div>
+    <h2>The EH Fitness Blueprint</h2>
+    <p>Everything I do, in one place. My mindset, my splits, my food, my supplements, and how I set macros to cut or bulk.</p>
+    <ul>
+      <li>Cut path and bulk path</li>
+      <li>Workout splits for 3, 4, 5, or 6 days</li>
+      <li>Macros, grocery list, and a full day of eating</li>
+      <li>Trackers you can actually use</li>
+    </ul>
+    <div class="bp-actions">
+      <a class="bp-btn bp-buy" href="https://buy.stripe.com/fZu6oJ7LzgfjaRh3Ym63K0g">Get the Blueprint &mdash; $49.99</a>
+      <a class="bp-btn bp-coach" href="https://buy.stripe.com/14A9AV1nbaUZ4sT0Ma63K0i">Coaching with Ethan &mdash; $99/month</a>
+    </div>
+    <p class="bp-note">Blueprint is a one-time payment. You get the PDF right after checkout. Coaching is monthly and you can cancel anytime.</p>
+  </section>
 
   <div class="app">
     <div class="app-sheen"></div>
@@ -381,19 +410,7 @@ button{font-family:inherit}
         <button class="add-btn" data-add>Subscribe</button>
       </div>
 
-      <div class="item recurring" data-id="online_coaching" data-price="150" data-recurring="month"
-           data-label="Online Coaching">
-        <div class="info"><h3>Online Coaching <span class="tag-mo">Monthly</span></h3><p>Remote programming and check-ins</p></div>
-        <div class="price"><div class="amt">$150</div><div class="per">per month</div></div>
-        <button class="add-btn" data-add>Subscribe</button>
-      </div>
 
-      <div class="item recurring" data-id="nutrition" data-price="20" data-recurring="month"
-           data-label="Nutrition Coaching">
-        <div class="info"><h3>Nutrition Coaching <span class="tag-mo">Monthly</span></h3><p>Add to any plan</p></div>
-        <div class="price"><div class="amt">$20</div><div class="per">per month</div></div>
-        <button class="add-btn" data-add>Subscribe</button>
-      </div>
 
     </div>
 
