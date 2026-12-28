@@ -312,17 +312,6 @@ button{font-family:inherit}
   .cart-review{padding:6px 14px 14px}
   .co-msg{margin:0 14px 14px}
 }
-
-.blueprint-card{width:100%;max-width:860px;margin:0 auto 22px;background:linear-gradient(135deg,#1a120c,#16171b 55%);border:1px solid rgba(219,84,30,.55);border-radius:24px;padding:26px 24px;text-align:left}
-.blueprint-card .kicker{color:#db541e;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin-bottom:8px}
-.blueprint-card h2{font-family:'Anton',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(28px,5vw,42px);line-height:1;margin-bottom:10px}
-.blueprint-card p{color:#e8e6df;max-width:640px;margin-bottom:14px}
-.blueprint-card ul{color:#c9c7c0;margin:0 0 18px 18px;line-height:1.7}
-.bp-actions{display:flex;gap:12px;flex-wrap:wrap}
-.bp-btn{display:inline-flex;padding:14px 24px;border-radius:100px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
-.bp-buy{background:#db541e;color:#fff}
-.bp-coach{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
-.bp-note{color:#9a9a96;font-size:13px;margin-top:12px}
 </style>
 </head>
 <body>
@@ -339,24 +328,6 @@ button{font-family:inherit}
     <p>Secure checkout by Stripe</p>
   </div>
 
-
-  <section class="blueprint-card">
-    <div class="kicker">New &middot; Digital guide</div>
-    <h2>The EH Fitness Blueprint</h2>
-    <p>Everything I do, in one place. My mindset, my splits, my food, my supplements, and how I set macros to cut or bulk.</p>
-    <ul>
-      <li>Cut path and bulk path</li>
-      <li>Workout splits for 3, 4, 5, or 6 days</li>
-      <li>Macros, grocery list, and a full day of eating</li>
-      <li>Trackers you can actually use</li>
-    </ul>
-    <div class="bp-actions">
-      <a class="bp-btn bp-buy" href="https://buy.stripe.com/fZu6oJ7LzgfjaRh3Ym63K0g">Get the Blueprint &mdash; $49.99</a>
-      <a class="bp-btn bp-coach" href="https://buy.stripe.com/14A9AV1nbaUZ4sT0Ma63K0i">Coaching with Ethan &mdash; $99/month</a>
-    </div>
-    <p class="bp-note">Blueprint is a one-time payment. You get the PDF right after checkout. Coaching is monthly and you can cancel anytime.</p>
-  </section>
-
   <div class="app">
     <div class="app-sheen"></div>
 
@@ -368,7 +339,7 @@ button{font-family:inherit}
         Meals <span class="count">5</span>
       </button>
       <button class="tab" data-panel="merch" role="tab" aria-selected="false">
-        Merch <span class="count">3</span>
+        Merch <span class="count">5</span>
       </button>
     </div>
 
@@ -410,7 +381,19 @@ button{font-family:inherit}
         <button class="add-btn" data-add>Subscribe</button>
       </div>
 
+      <div class="item recurring" data-id="online_coaching" data-price="150" data-recurring="month"
+           data-label="Online Coaching">
+        <div class="info"><h3>Online Coaching <span class="tag-mo">Monthly</span></h3><p>Remote programming and check-ins</p></div>
+        <div class="price"><div class="amt">$150</div><div class="per">per month</div></div>
+        <button class="add-btn" data-add>Subscribe</button>
+      </div>
 
+      <div class="item recurring" data-id="nutrition" data-price="20" data-recurring="month"
+           data-label="Nutrition Coaching">
+        <div class="info"><h3>Nutrition Coaching <span class="tag-mo">Monthly</span></h3><p>Add to any plan</p></div>
+        <div class="price"><div class="amt">$20</div><div class="per">per month</div></div>
+        <button class="add-btn" data-add>Subscribe</button>
+      </div>
 
     </div>
 
@@ -548,12 +531,18 @@ button{font-family:inherit}
 
       <div class="merch-card" data-product="merch_ringer">
         <div class="merch-photo">
-          <div class="coming">Photo<br>coming soon</div>
+          <img class="main" src="images/merch/merch-golden-white.jpg" alt="EH Fitness Golden Era Tee — white">
+          <div class="thumbs"></div>
         </div>
         <div class="merch-info">
           <h3>EH Fitness (Golden Era Tee)</h3>
           <p class="desc">Old-school ringer style. EH barbell logo on the chest.</p>
           <div class="mprice">$32.50</div>
+          <div class="opt-label">Color</div>
+          <div class="opt-row" data-opt="color">
+            <button type="button" class="opt on" data-val="White">White</button>
+            <button type="button" class="opt" data-val="Cream">Cream</button>
+          </div>
           <div class="opt-label">Size</div>
           <div class="opt-row" data-opt="size">
             <button type="button" class="opt" data-val="S">S</button>
@@ -570,12 +559,77 @@ button{font-family:inherit}
 
       <div class="merch-card" data-product="merch_sweatshirt">
         <div class="merch-photo">
-          <div class="coming">Photo<br>coming soon</div>
+          <img class="main" src="images/merch/merch-sweatshirt-black.jpg" alt="EH Fitness Hoodie — black, front">
+          <div class="thumbs">
+            <button type="button" class="on" data-src="images/merch/merch-sweatshirt-black.jpg"><img src="images/merch/merch-sweatshirt-black.jpg" alt="Front"></button>
+            <button type="button" data-src="images/merch/merch-hoodie-back.jpg"><img src="images/merch/merch-hoodie-back.jpg" alt="Back"></button>
+            <button type="button" data-src="images/merch/merch-hoodie-sleeve.jpg"><img src="images/merch/merch-hoodie-sleeve.jpg" alt="Sleeve flag"></button>
+          </div>
         </div>
         <div class="merch-info">
-          <h3>EH Fitness Sweatshirt</h3>
-          <p class="desc">EH barbell logo on the front. 1% Better Every Day on the back.</p>
+          <h3>EH Fitness Hoodie</h3>
+          <p class="desc">EH barbell logo on the front, 1% Better Every Day down the back, flag on the sleeve.</p>
           <div class="mprice">$45</div>
+          <div class="opt-label">Color</div>
+          <div class="opt-row" data-opt="color">
+            <button type="button" class="opt on" data-val="Black">Black</button>
+          </div>
+          <div class="opt-label">Size</div>
+          <div class="opt-row" data-opt="size">
+            <button type="button" class="opt" data-val="S">S</button>
+            <button type="button" class="opt" data-val="M">M</button>
+            <button type="button" class="opt" data-val="L">L</button>
+            <button type="button" class="opt" data-val="XL">XL</button>
+            <button type="button" class="opt" data-val="2XL">2XL</button>
+            <button type="button" class="opt" data-val="3XL">3XL</button>
+          </div>
+          <div class="merch-hint">Pick a size first.</div>
+          <div class="merch-foot"><button type="button" class="add-btn" data-merch-add>Add</button></div>
+        </div>
+      </div>
+
+      <div class="merch-card" data-product="merch_quarterzip">
+        <div class="merch-photo">
+          <img class="main" src="images/merch/merch-quarterzip-front.jpg" alt="EH Fitness Quarter-Zip Pullover — black, front">
+          <div class="thumbs">
+            <button type="button" class="on" data-src="images/merch/merch-quarterzip-front.jpg"><img src="images/merch/merch-quarterzip-front.jpg" alt="Front"></button>
+            <button type="button" data-src="images/merch/merch-quarterzip-logo.jpg"><img src="images/merch/merch-quarterzip-logo.jpg" alt="Chest logo"></button>
+          </div>
+        </div>
+        <div class="merch-info">
+          <h3>EH Fitness Quarter-Zip Pullover</h3>
+          <p class="desc">Clean chest logo, flag on the sleeve. Layer it over a tee or wear it on its own.</p>
+          <div class="mprice">$40</div>
+          <div class="opt-label">Color</div>
+          <div class="opt-row" data-opt="color">
+            <button type="button" class="opt on" data-val="Black">Black</button>
+          </div>
+          <div class="opt-label">Size</div>
+          <div class="opt-row" data-opt="size">
+            <button type="button" class="opt" data-val="S">S</button>
+            <button type="button" class="opt" data-val="M">M</button>
+            <button type="button" class="opt" data-val="L">L</button>
+            <button type="button" class="opt" data-val="XL">XL</button>
+            <button type="button" class="opt" data-val="2XL">2XL</button>
+            <button type="button" class="opt" data-val="3XL">3XL</button>
+          </div>
+          <div class="merch-hint">Pick a size first.</div>
+          <div class="merch-foot"><button type="button" class="add-btn" data-merch-add>Add</button></div>
+        </div>
+      </div>
+
+      <div class="merch-card" data-product="merch_polo">
+        <div class="merch-photo">
+          <img class="main" src="images/merch/merch-polo-black.jpg" alt="EH Fitness Polo Shirt — black, front">
+        </div>
+        <div class="merch-info">
+          <h3>EH Fitness Polo Shirt</h3>
+          <p class="desc">Clean chest logo. Dress it up or wear it to train.</p>
+          <div class="mprice">$35</div>
+          <div class="opt-label">Color</div>
+          <div class="opt-row" data-opt="color">
+            <button type="button" class="opt on" data-val="Black">Black</button>
+          </div>
           <div class="opt-label">Size</div>
           <div class="opt-row" data-opt="size">
             <button type="button" class="opt" data-val="S">S</button>
@@ -680,12 +734,18 @@ const saveMeals=()=>{ try{ localStorage.setItem(MKEY,JSON.stringify(meals)); }ca
 const MERCH={
   merch_tee:{price:27.50,label:'EH Fitness T-Shirt'},
   merch_ringer:{price:32.50,label:'EH Fitness (Golden Era Tee)'},
-  merch_sweatshirt:{price:45.00,label:'EH Fitness Sweatshirt'}
+  merch_sweatshirt:{price:45.00,label:'EH Fitness Hoodie'},
+  merch_quarterzip:{price:40.00,label:'EH Fitness Quarter-Zip Pullover'},
+  merch_polo:{price:35.00,label:'EH Fitness Polo Shirt'}
 };
 const MERCH_SIZES=['S','M','L','XL','2XL','3XL'];
 const TEE_IMGS={
-  Black:['images/merch/merch-tee-black-front.jpg','images/merch/merch-tee-black-back.jpg'],
+  Black:['images/merch/merch-tee-black-front.jpg','images/merch/merch-tee-black-worn.jpg','images/merch/merch-tee-black-back.jpg'],
   White:['images/merch/merch-tee-white-back.jpg']
+};
+const GOLDEN_IMGS={
+  White:['images/merch/merch-golden-white.jpg','images/merch/merch-golden-white-back.jpg'],
+  Cream:['images/merch/merch-golden-cream.jpg']
 };
 const MERCH_KEY='ehf_merch_v1';
 let merchCart=[];
@@ -804,7 +864,7 @@ function merchSel(card){
   };
 }
 function renderTeeImgs(card,color){
-  const imgs=TEE_IMGS[color]||[];
+  const imgs=(card.dataset.product==='merch_ringer'?GOLDEN_IMGS[color]:TEE_IMGS[color])||[];
   const main=card.querySelector('.merch-photo .main');
   const thumbs=card.querySelector('.merch-photo .thumbs');
   if(!main||!thumbs) return;
@@ -923,6 +983,7 @@ document.addEventListener('click',e=>{
     opt.classList.add('on');
     card.querySelector('.merch-hint').classList.remove('show');
     if(optRow.dataset.opt==='color'&&card.dataset.product==='merch_tee') renderTeeImgs(card,opt.dataset.val);
+    if(optRow.dataset.opt==='color'&&card.dataset.product==='merch_ringer') renderTeeImgs(card,opt.dataset.val);
     renderMerchCards();
     return;
   }
